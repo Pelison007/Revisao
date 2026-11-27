@@ -1,0 +1,32 @@
+﻿@baseUrl = http://localhost:5210
+@livroId = 1
+### Verificar a API
+GET {{baseUrl}}/
+
+### Listar livros
+GET {{baseUrl}}/api/livro/listar
+
+### Buscar livro por ID
+
+GET {{baseUrl}}/api/livro/buscar/{{livroId}}
+
+### Cadastrar livro
+POST {{baseUrl}}/api/livro/cadastrar
+Content-Type: application/json
+
+{
+  "nome": "O Senhor dos Anéis",
+  "autor": "J. R. R. Tolkien"
+}
+
+### Alterar livro
+PUT {{baseUrl}}/api/livro/alterar/{{livroId}}
+Content-Type: application/json
+
+{
+  "nome": "O Senhor dos Anéis: A Sociedade do Anel",
+  "autor": "J. R. R. Tolkien"
+}
+
+### Deletar livro
+DELETE {{baseUrl}}/api/livro/deletar/{{livroId}}
